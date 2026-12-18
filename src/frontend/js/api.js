@@ -5,7 +5,7 @@ import { getIdToken } from "./auth.js";
 
 // Change this value if the backend runs on another host or port.
 // Backend default from README: http://127.0.0.1:3000
-export const API_BASE_URL = "http://127.0.0.1:3000";
+export cconst API_BASE_URL = 'https://room4u-staging-api.onrender.com';
 
 export class ApiError extends Error {
   constructor(message, { status = 0, code = "API_ERROR", requestId = null } = {}) {
